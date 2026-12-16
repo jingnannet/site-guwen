@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guwen.jingnan.net/sitemap.xml
